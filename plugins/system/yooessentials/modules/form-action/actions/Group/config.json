@@ -1,0 +1,34 @@
+{
+    "name": "group",
+    "title": "Group",
+    "group": "basic",
+    "description": "Execute actions as a group",
+    "icon": "${url:~yooessentials_url/modules/form-action/actions/Group/icon.svg}",
+    "fields": {
+        "actions": {
+            "type": "yooessentials-form-actions",
+            "txtAdd": "Add Action",
+            "txtEmpty": "No actions yet."
+        },
+        "name": "${yooessentials.form.fields.action_name}",
+        "status": "${yooessentials.form.fields.action_status}",
+        "continue_on_error": "${yooessentials.form.fields.action_continue_on_error}",
+        "conditions": "${yooessentials.form.fields.action_conditions}",
+        "continue_on_error": "${yooessentials.form.fields.action_continue_on_error}"
+    },
+    "fieldset": {
+        "default": {
+            "type": "tabs",
+            "fields": [
+                {
+                    "title": "Actions",
+                    "fields": ["actions"]
+                },
+                {
+                    "title": "Advanced",
+                    "fields": ["name", "status", "conditions", "continue_on_error"]
+                }
+            ]
+        }
+    }
+}

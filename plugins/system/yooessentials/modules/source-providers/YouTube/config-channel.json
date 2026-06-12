@@ -1,0 +1,30 @@
+{
+    "name": "youtube-channel",
+    "title": "YouTube Channel",
+    "description": "Public videos from a YouTube channel",
+    "group": "Social Media",
+    "collection": "YouTube",
+    "icon": "${url:~yooessentials_url/modules/integrations/YouTube/icon.svg}",
+    "endpoints": {
+        "presave": "yooessentials/source/youtube/presave"
+    },
+    "fields": {
+        "name": "${yooessentials.source.fields.name}",
+        "description": "${yooessentials.source.fields.description}",
+        "status": "${yooessentials.source.fields.status}",
+        "api_key": {
+            "label": "API Key",
+            "type": "yooessentials-connected-auth",
+            "connections": {
+                "google-api-key": []
+            },
+            "description": "The Google API Key which to authenticate with."
+        },
+        "channel_id": {
+            "label": "Channel ID",
+            "enable": "api_key",
+            "description": "The YouTube Channel ID from which to create the source."
+        },
+        "cache_default": "${yooessentials.source.fields.cache_default_limited}"
+    }
+}

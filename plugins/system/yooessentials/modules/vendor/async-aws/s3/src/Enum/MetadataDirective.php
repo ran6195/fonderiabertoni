@@ -1,0 +1,14 @@
+<?php
+
+namespace ZOOlanders\YOOessentials\Vendor\AsyncAws\S3\Enum;
+
+/** @internal */
+final class MetadataDirective
+{
+    public const COPY = 'COPY';
+    public const REPLACE = 'REPLACE';
+    public static function exists(string $value) : bool
+    {
+        return isset([self::COPY => \true, self::REPLACE => \true][$value]);
+    }
+}

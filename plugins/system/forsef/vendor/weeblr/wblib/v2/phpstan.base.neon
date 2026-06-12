@@ -1,0 +1,10 @@
+parameters:
+    level: 0
+    paths:
+        #- packages/integrations
+        - V:\dev\workspaces\products\wblib\src\main\Forsef\packages\integrations\googleapis\vendor\guzzlehttp\psr7\src\Uri.php
+        #- ai
+        #- platform/platforminterface.php
+        #- platform/joomla
+
+

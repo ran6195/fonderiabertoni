@@ -1,0 +1,27 @@
+includes:
+    - phpstan.base.neon
+
+parameters:
+    reportUnmatchedIgnoredErrors: false
+    scanDirectories:
+            - packages/integrations/googleapis/
+    # This helps PHPStan understand you are targeting modern PHP
+    # even if you are running on an older local version
+    phpVersion: 80500
+    ignoreErrors:
+      # 1. Force-silence the "Critical" discovery errors you saw
+      - '#unknown (class|interface)#'
+      - '#contains abstract method#'
+      - '#implements unknown interface#'
+
+      # 2. The Negative Lookahead:
+      # IGNORE everything that DOES NOT contain the PHP 8.4 deprecation message.
+      -
+        message: '#^((?!implicitly).)*$#'
+        reportUnmatched: false
+      # 3. If specific files still shout, add their directory here to bypass discovery
+    excludePaths:
+      analyseAndScan:
+       - '*/Tests/*'
+       - '*/Test/*'
+       - '*/PHPUnit/*'

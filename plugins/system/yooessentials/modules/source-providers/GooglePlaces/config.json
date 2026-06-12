@@ -1,0 +1,32 @@
+{
+    "name": "google-places",
+    "title": "Google Places",
+    "description": "Source based on Google Places",
+    "group": "misc",
+    "icon": "${url:~yooessentials_url/modules/integrations/GooglePlaces/icon.svg}",
+    "endpoints": {
+        "presave": "yooessentials/source/google-places"
+    },
+    "fields": {
+        "name": "${yooessentials.source.fields.name}",
+        "description": "${yooessentials.source.fields.description}",
+        "status": "${yooessentials.source.fields.status}",
+        "account": {
+            "label": "Account",
+            "type": "yooessentials-connected-auth",
+            "connections": {
+                "google-api-key": []
+            },
+            "description": "The Google API Key to authenticate with."
+        },
+        "placeId": {
+            "label": "Place",
+            "type": "yooessentials-select-dropdown-async",
+            "description": "The Google Place from which to create the source. Search for places by typing their name or address.",
+            "endpoint": "yooessentials/source/google-places/search",
+            "enable": "account",
+            "watch": "account"
+        },
+        "cache_default": "${yooessentials.source.fields.cache_default_limited}"
+    }
+}

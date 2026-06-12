@@ -1,0 +1,15 @@
+{
+    "panels": {
+        "yooessentials-advanced": {
+            "fields": {
+                "_addons": {
+                    "fields": {
+                        "form.state": {
+                            "enable": true
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

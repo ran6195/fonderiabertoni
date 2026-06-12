@@ -1,0 +1,7 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'PLG_SYSTEM_FORSEF' => 'Sistema - 4SEF',
+  'PLG_SYSTEM_FORSEF_XML_DESCRIPTION' => 'URL SEF per il tuo sito Joomla',
+  'PLG_SYSTEM_FORSEF_PRIVACY_CAPABILITIES' => '4SEF non memorizza informazioni personali private.',
+);

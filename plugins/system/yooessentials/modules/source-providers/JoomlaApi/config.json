@@ -1,0 +1,31 @@
+{
+    "name": "joomla-api",
+    "title": "Joomla API",
+    "description": "Source based on Joomla Web Services API",
+    "group": "Structured Data",
+    "icon": "${url:~yooessentials_url/modules/integrations/Joomla/icon.svg}",
+    "endpoints": {
+        "presave": "yooessentials/source/joomla/save"
+    },
+    "fields": {
+        "name": "${yooessentials.source.fields.name}",
+        "description": "${yooessentials.source.fields.description}",
+        "status": "${yooessentials.source.fields.status}",
+        "url": {
+            "label": "Site URL",
+            "description": "The Joomla site URL which to retrieve the data from. Defaults to the current site.",
+            "attrs": {
+                "placeholder": "${yooessentials.siteUrl}"
+            }
+        },
+        "auth": {
+            "label": "Authentication",
+            "type": "yooessentials-connected-auth",
+            "description": "Authentication is required for all Joomla API requests. Obtain an API Token from the Joomla User Manager dashboard. For security, create a dedicated user with minimal permissions and use its API Token.",
+            "connections": {
+                "api-key": []
+            }
+        },
+        "cache_default": "${yooessentials.source.fields.cache_default}"
+    }
+}

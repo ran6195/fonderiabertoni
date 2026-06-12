@@ -1,0 +1,5 @@
+<?php
+
+namespace ZOOlanders\YOOessentials\Vendor;
+
+return ["country" => "Bonaire, Sint Eustatius and Saba", "subdivisions" => ["BO" => "Bonaire", "SA" => "Saba", "SE" => "Sint Eustatius"]];

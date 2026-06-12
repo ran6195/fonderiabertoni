@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>System - Essentials YOOtheme Pro</name>
+    <description>Essential Addons for YOOtheme Pro by ZOOlanders</description>
+    <version>3.0.7</version>
+    <variant>PRO</variant>
+    <creationDate>May 2026</creationDate>
+    <author>ZOOlanders</author>
+    <authorUrl>https://www.zoolanders.com</authorUrl>
+    <copyright>Copyright (C) Joolanders, SL</copyright>
+    <license>http://www.gnu.org/licenses/gpl.html GNU/GPL</license>
+    <element>yooessentials</element>
+    <scriptfile>script.php</scriptfile>
+    <namespace path="src">Joomla\Plugin\System\YOOessentials</namespace>
+    <dlid prefix="dlid=" />
+    <files>
+        <folder plugin="yooessentials">services</folder>
+        <folder>src</folder>
+        <folder>modules</folder>
+        <filename>CHANGELOG.md</filename>
+        <filename>checksums</filename>
+    </files>
+    <updateservers>
+        <server
+            name="Essentials YOOtheme Pro"
+            type="extension"
+            priority="1"
+        >http://static.zoolanders.com/updates/yooessentials-joomla-premium.xml</server>
+    </updateservers>
+</extension>

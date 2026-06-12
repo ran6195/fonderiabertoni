@@ -1,0 +1,13 @@
+<?php
+
+namespace ZOOlanders\YOOessentials\Vendor\League\Flysystem;
+
+use RuntimeException;
+/** @internal */
+final class CorruptedPathDetected extends RuntimeException implements FilesystemException
+{
+    public static function forPath(string $path) : CorruptedPathDetected
+    {
+        return new CorruptedPathDetected("Corrupted path detected: " . $path);
+    }
+}

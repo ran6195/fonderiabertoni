@@ -1,0 +1,22 @@
+# Configurazione con credenziali (DB, SMTP) — non committare mai
+configuration.php
+
+# Backup e vecchia versione
+/old/
+*.zip
+
+# Runtime Joomla
+/tmp/*
+!/tmp/index.html
+/cache/*
+!/cache/index.html
+/administrator/logs/*
+!/administrator/logs/index.html
+!/administrator/logs/.htaccess
+
+# Claude Code
+/.claude/
+
+# OS
+.DS_Store
+Thumbs.db

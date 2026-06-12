@@ -1,0 +1,36 @@
+{
+    "name": "download",
+    "title": "Download File",
+    "description": "Trigger a file download",
+    "icon": "${url:~yooessentials_url/modules/form-action/actions/Download/icon.svg}",
+    "group": "misc",
+    "fields": {
+        "file": {
+            "label": "File",
+            "description": "Pick or input a file to be downloaded.",
+            "type": "yooessentials-file",
+            "mode": "file",
+            "source": true,
+            "formPlaceholder": true
+        },
+        "name": "${yooessentials.form.fields.action_name}",
+        "status": "${yooessentials.form.fields.action_status}",
+        "continue_on_error": "${yooessentials.form.fields.action_continue_on_error}",
+        "conditions": "${yooessentials.form.fields.action_conditions}"
+    },
+    "fieldset": {
+        "default": {
+            "type": "tabs",
+            "fields": [
+                {
+                    "title": "Action",
+                    "fields": ["file"]
+                },
+                {
+                    "title": "Advanced",
+                    "fields": ["name", "status", "continue_on_error", "conditions"]
+                }
+            ]
+        }
+    }
+}
